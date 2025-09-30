@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<head>
+    <title>Información del Sistema - Flask</title>
+    <link rel="stylesheet" type="text/css"
+        href="{{ url_for('static',filename='style2.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Bienvenido: esta es tu informacion </h1>    
+        <p><b>Direccion IP:</b> {{ ip }}</p>
+        <p><b>Sistema Operativo:</b> {{ sistema }} {{ release }}</p>
+        <p><b>Versión del SO:</b> {{ version }}</p>
+        <p><b>Fecha y Hora:</b> {{ fecha_hora }}</p>
+        <p><b>Usuario actual:</b> {{ usuario }}</p>
+        <p><b>Ruta de este programa:</b> {{ ruta }}</p>
+        <p><b>Jose Luis Flores Tehua</b></p>
+    </div>
+</body>
+</html>
